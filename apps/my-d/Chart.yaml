@@ -1,0 +1,13 @@
+apiVersion: v2
+name: my-d
+description: Chart to deploy D clone using generic applications chart
+type: application
+version: 0.1.0
+appVersion: "1.0"
+
+dependencies:
+  - name: base-application
+    alias: my-d
+    version: 0.1.0
+    repository: "file://../../charts/applications"
+    condition: my-d.enabled
