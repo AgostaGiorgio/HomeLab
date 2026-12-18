@@ -75,8 +75,8 @@ n8n:
       value: "5678"
     - name: NODES_EXCLUDE
       value: '["n8n-nodes-base.localFileTrigger"]'
-    - name: N8N_ALLOWED_FILESYSTEM_PATHS
-      value: "/data/shared"
+    - name: N8N_RESTRICT_FILE_ACCESS_TO
+      value: "/data/shared;/home/node/.n8n-files"
     - name: N8N_ENFORCE_SETTINGS_FILE_PERMISSIONS
       value: "false"
 
@@ -98,8 +98,8 @@ n8n:
               key: N8N_RUNNERS_AUTH_TOKEN
         - name: N8N_RUNNERS_LAUNCHER_LOG_LEVEL
           value: "info"
-        - name: N8N_ALLOWED_FILESYSTEM_PATHS
-          value: "/data/shared"
+        - name: N8N_RESTRICT_FILE_ACCESS_TO
+          value: "/data/shared;/home/node/.n8n-files"
         - name: N8N_ENFORCE_SETTINGS_FILE_PERMISSIONS
           value: "false"
       resources:
